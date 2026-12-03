@@ -36,9 +36,8 @@ img{max-width:100%;display:block}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .nav.page{background:rgba(16,16,18,.78);color:#F5F5F7;border-color:rgba(255,255,255,.08)}}
 :root[data-theme="dark"] .nav.page{background:rgba(16,16,18,.78);color:#F5F5F7;border-color:rgba(255,255,255,.08)}
 .nav-in{max-width:1040px;margin:0 auto;height:52px;padding:0 16px;display:flex;align-items:center;justify-content:space-between;gap:8px}
-.nav-name{text-decoration:none;min-height:44px;display:flex;align-items:center;gap:7px}
+.nav-name{text-decoration:none;min-height:44px;display:flex;align-items:center}
 .nav-name em{font-family:Georgia,"Times New Roman",serif;font-size:21px;font-weight:400;letter-spacing:0}
-.nav-name span{font-size:12px;opacity:.6;font-weight:500;white-space:nowrap}
 .nav-r{display:flex;align-items:center}
 .nav-link{font-size:13px;text-decoration:none;opacity:.85;min-height:44px;display:flex;align-items:center;padding:0 9px;white-space:nowrap}
 .nav-cta{min-height:44px;display:flex;align-items:center;text-decoration:none;padding-left:6px}
@@ -47,7 +46,7 @@ img{max-width:100%;display:block}
 .nav.dark .nav-cta span b{color:#000}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .nav.page .nav-cta span b{color:#000}}
 :root[data-theme="dark"] .nav.page .nav-cta span b{color:#000}
-@media (max-width:430px){.nav-link.opt{display:none}.nav-name span{display:none}}
+@media (max-width:430px){.nav-link.opt{display:none}}
 
 /* hero */
 .hero{height:640vh;height:640svh;position:relative;background:var(--hero);color:var(--hero-ink)}
@@ -342,7 +341,7 @@ footer{background:var(--hero);color:#6E6E73;font-size:12px;text-align:center;pad
 
 <header class="nav" id="nav">
   <div class="nav-in">
-    <a class="nav-name" href="#hero"><em>airweave</em><span>Performance Sleep Kit</span></a>
+    <a class="nav-name" href="#hero"><em>airweave</em></a>
     <nav class="nav-r" aria-label="Sections">
       <a class="nav-link" href="#items">Inside</a>
       <a class="nav-link" href="#flow">Pack &amp; go</a>
