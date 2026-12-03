@@ -509,7 +509,7 @@ const DUVET=["data:image/webp;base64,UklGRqAbAABXRUJQVlA4IJQbAADwewGdASqABIgCPql
     const r=hero.getBoundingClientRect(),range=hero.offsetHeight-innerHeight;
     const p=reduce?1:clamp(-r.top/range);
     S1.draw(Math.round(seg(p,.03,.38)*(SEQ.length-1)));
-    const a=seg(p,.01,.07),b=seg(p,.35,.42)*(1-seg(p,.49,.54));
+    const a=reduce?0:seg(p,.01,.07),b=seg(p,.35,.42)*(1-seg(p,.49,.54));
     A.style.opacity=1-a;A.style.transform=`translateY(${-a*24}px)`;
     B.style.opacity=b;B.style.transform=`translateY(${(1-b)*18}px)`;
     B.setAttribute('aria-hidden',b<.5);
